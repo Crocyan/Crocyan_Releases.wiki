@@ -29,7 +29,7 @@
           DB_HOST: db
           DB_PORT: "5432"
           DB_USER: crocyan
-          DB_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD before starting}
+          DB_PASSWORD: crocyan
           DB_NAME: crocyan
           TZ: Asia/Shanghai
           # 可选：指定管理员账号和密码，以下两项需成对启用
@@ -43,7 +43,7 @@
         image: postgres:18
         environment:
           POSTGRES_USER: crocyan
-          POSTGRES_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD before starting}
+          POSTGRES_PASSWORD: crocyan
           POSTGRES_DB: crocyan
         volumes:
           - postgres_data:/var/lib/postgresql
@@ -56,14 +56,12 @@
     volumes:
       postgres_data:
 
-启动前设置数据库密码：
+    networks:
+      default:
+        driver: bridge
 
-    export DB_PASSWORD='替换为强密码'
-    docker compose up -d
+在同一目录启动：
 
-Windows PowerShell：
-
-    $env:DB_PASSWORD = "替换为强密码"
     docker compose up -d
 
 ## 3. 完成首次登录

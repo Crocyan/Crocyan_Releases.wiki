@@ -43,6 +43,10 @@ Crocyan 的外部服务都是按需启用的。建议先完成媒体库扫描和
 
 ## Trakt
 
+> Crocyan uses Trakt but is not endorsed or certified by Trakt
+
+Crocyan 使用 Trakt，但未获得 Trakt 的认可或认证。
+
 每位用户在「用户中心 → 我的 Trakt」绑定自己的账号。默认使用内置公共应用和共享中转进行浏览器授权，无需配置环境变量；绑定后启用个人上传或回写并保存，管理员不再选择多个用户共用授权。
 
 - 播放进度同步 start、pause、stop 和完成状态；
