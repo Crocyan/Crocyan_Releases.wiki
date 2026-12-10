@@ -24,6 +24,8 @@ Telegram 管理员可以使用：
 
 ## 升级前检查
 
+正式镜像与在线更新包 `bootstrap.tar.gz` 使用同一份 Linux amd64、CPython 3.14 编译产物；编译只发生在构建时。Python 或系统架构不匹配时应先更新基础镜像。
+
 - 备份 /config 持久化目录；
 - 备份 PostgreSQL 数据卷；
 - 阅读 [Crocyan_Releases](https://github.com/Waynenet/Crocyan_Releases) 的发布说明；
