@@ -59,4 +59,4 @@ Crocyan 自带管理端和 Emby 协议兼容媒体服务。它负责媒体库、
 
 - [常见问题](FAQ)
 - [项目发布与升级说明](Upgrade)
-- [Crocyan Releases](https://github.com/Waynenet/Crocyan_Releases)
+- [Crocyan Releases](https://github.com/Crocyan/Crocyan_Releases)

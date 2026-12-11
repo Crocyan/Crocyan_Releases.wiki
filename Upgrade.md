@@ -28,7 +28,7 @@ Telegram 管理员可以使用：
 
 - 备份 /config 持久化目录；
 - 备份 PostgreSQL 数据卷；
-- 阅读 [Crocyan_Releases](https://github.com/Waynenet/Crocyan_Releases) 的发布说明；
+- 阅读 [Crocyan_Releases](https://github.com/Crocyan/Crocyan_Releases) 的发布说明；
 - 确认容器内路径和资源目录仍然可写；
 - 生产环境保留可回滚的 Compose 文件和镜像标签。
 
